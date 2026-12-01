@@ -154,16 +154,16 @@ I'm particularly interested in:
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=jayvala5555&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+<!-- <img width="49%" src="https://github-readme-stats.vercel.app/api?username=jayvala5555&show_icons=true&include_all_commits=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jayvala5555&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
 
-<br/><br/>
+<br/><br/> -->
 
 <img width="65%" src="https://streak-stats.demolab.com?user=jayvala5555&theme=tokyonight&hide_border=true" />
 
 <br/><br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=jayvala5555&theme=tokyo-night&hide_border=true&area=true" />
+<img src="./github-metrics.svg" width="100%" alt="GitHub Metrics" />
 
 </div>
 
