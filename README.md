@@ -5,7 +5,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=200&color=0:0D1117,50:123B50,100:00BFA6&text=JAY%20VALA&fontColor=FFFFFF&fontSize=65&fontAlignY=48&desc=ROBOTICS%20SOFTWARE%20ENGINEER%20%7C%20AI%20%26%20AUTONOMOUS%20SYSTEMS&descSize=15&descAlignY=70&animation=fadeIn" width="100%" />
+<img src="./assets/profile-header.svg" width="100%" alt="Jay Vala - Robotics Software Engineer" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=00BFA6&center=true&vCenter=true&width=750&lines=Building+Software+That+Brings+Robots+to+Life;Industrial+Robotics+%7C+Multi-Robot+Systems;Autonomous+Navigation+%7C+Robot+Manipulation;C%2B%2B+%7C+Python+%7C+ROS+2+%7C+MuJoCo" alt="Typing SVG" />
