@@ -49,7 +49,7 @@ My experience spans real-world warehouse automation and multi-robot navigation, 
 
 ### Robotics & Development
 
-<img src="https://skillicons.dev/icons?i=linux,docker,git,github,bash,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=linux,cmake,git,github,githubactions,gitlab,docker,postman,bash,vscode,notion&theme=dark" />
 
 ### Robotics Frameworks & Tools
 
