@@ -39,7 +39,7 @@ My experience spans real-world warehouse automation and multi-robot navigation, 
 
 ---
 
-## `02. TECHNICAL ARSENAL`
+## `02. TOOLS & TECHNOLOGIES`
 
 <div align="center">
 
