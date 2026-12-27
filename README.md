@@ -23,7 +23,7 @@
 
 ## `01. ABOUT ME`
 
-I'm a **Robotics Software Engineer** with hands-on experience in industrial robotics, Fleet Management Systems (FMS), multi-robot coordination, and backend software development.
+I'm a **Robotics Software Engineer** with hands-on experience in industrial robotics, Fleet Management Systems (FMS), multi-robot coordination, and backend software development. 
 
 I enjoy working at the intersection of robotics and software engineering — building systems that connect algorithms, hardware, and intelligent automation.
 
@@ -89,7 +89,7 @@ My experience spans real-world warehouse automation and multi-robot navigation, 
 - Implemented Python-based Integer Programming approaches for multi-agent navigation.
 - Worked on constraint-based footprint reservation for collision-free navigation across different robot types.
 - Contributed to FMS UI development, area map optimization, and AGV scheduling.
-- Participated in customer-site deployment, testing, debugging, and operational validation.
+- Participated in customer-site deployment, testing, debugging, and operational validation. 
 
 ### ⚙️ Addverb | Mobile Robotics / FMS Intern
 
